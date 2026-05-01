@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pro Hangman Game 🎮</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Hangman Game 🎯</h1>
+
+    <div id="hangman">😃</div>
+
+    <p id="word"></p>
+
+    <div id="keyboard"></div>
+
+    <p id="wrong">Wrong: 0</p>
+    <p id="message"></p>
+
+    <p id="highScore">High Score: 0</p>
+
+    <!-- Controls -->
+    <select id="difficulty">
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+    </select>
+
+    <br><br>
+
+    <button onclick="giveHint()">💡 Hint</button>
+    <button onclick="startCustomGame()">✍️ Custom</button>
+    <button onclick="startMultiplayer()">👥 Multiplayer</button>
+    <button onclick="restartGame()">🔄 Restart</button>
+
+    <!-- Sounds -->
+    <audio id="winSound" src="sounds/win.mp3.aac"></audio>
+    <audio id="loseSound" src="sounds/lose.mp3.aac"></audio>
+    <audio id="clickSound" src="sounds/click.mp3.aac"></audio>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>>
